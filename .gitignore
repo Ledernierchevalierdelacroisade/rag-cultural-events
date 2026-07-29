@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 screenshots/
 requirements_broken.txt
+data/logs/
