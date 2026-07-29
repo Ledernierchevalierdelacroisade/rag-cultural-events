@@ -1,0 +1,16 @@
+{
+    "total_cases": 20,
+    "evaluated_cases": 20,
+    "technical_errors": 0,
+    "correct_answers": 20,
+    "partially_correct_answers": 0,
+    "incorrect_answers": 0,
+    "automatic_success_rate": 1.0,
+    "average_keyword_score": 0.913,
+    "average_similarity_score": 0.579,
+    "exact_match_count": 20,
+    "exact_match_rate": 1.0,
+    "average_response_time_seconds": 9.495,
+    "cases_with_sources": 20,
+    "source_coverage_rate": 1.0
+}

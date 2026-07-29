@@ -1,0 +1,7 @@
+.venv/
+.venv-ragas/
+.env
+__pycache__/
+*.pyc
+screenshots/
+requirements_broken.txt

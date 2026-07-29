@@ -1,0 +1,11 @@
+﻿Identifiant,Question,Statut automatique,Score mots-clés,Nombre de sources,Temps de réponse (s),Validation humaine,Commentaire humain
+jazz_paris,Quels concerts de jazz sont proposés à Paris ?,correcte,1.0,3,7.967,,
+exposition_gratuite,Je cherche une exposition gratuite à Paris.,correcte,1.0,3,2.551,,
+culture_japonaise,Je cherche une activité consacrée à la culture japonaise.,correcte,1.0,3,6.219,,
+atelier_danse,Existe-t-il un atelier de danse à Paris ?,partiellement correcte,0.5,3,1.227,,
+evenement_musical,Quels événements musicaux puis-je découvrir à Paris ?,correcte,0.667,3,6.36,,
+activite_famille,Quelle activité culturelle puis-je faire en famille à Paris ?,correcte,1.0,3,6.888,,
+conference,Je cherche une conférence culturelle à Paris.,correcte,1.0,3,4.452,,
+langue,Je cherche une activité culturelle pour découvrir une langue.,erreur technique,0.0,0,0.49,,"Erreur : Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {""object"":""error"",""message"":""Rate limit exceeded"",""type"":""rate_limited"",""param"":null,""code"":""1300"",""raw_status_code"":429}"
+information_absente,Quels événements ont lieu sur la planète Mars ?,erreur technique,0.0,0,0.391,,"Erreur : Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {""object"":""error"",""message"":""Rate limit exceeded"",""type"":""rate_limited"",""param"":null,""code"":""1300"",""raw_status_code"":429}"
+question_generale,Que puis-je faire culturellement à Paris ?,correcte,1.0,3,6.616,,

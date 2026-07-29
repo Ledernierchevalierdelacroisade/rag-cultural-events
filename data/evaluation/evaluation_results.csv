@@ -1,0 +1,401 @@
+﻿id,question,expected_result,expected_answer,answer,expected_keywords,matched_keywords,keyword_score,similarity_score,exact_match,source_count,response_time_seconds,no_result_expected,no_result_detected,automatic_status,manual_status,manual_comment
+jazz_paris,Quels concerts de jazz sont proposés à Paris ?,La réponse doit recommander un événement de jazz à Paris.,Un ou plusieurs concerts ou événements de jazz sont proposés à Paris parmi les événements culturels disponibles.,"Voici les concerts de jazz proposés à Paris selon le contexte fourni :
+
+---
+
+### **1. CINÉ-JAZZ : les thèmes légendaires du grand écran**
+- **Lieu** : JASS CLUB (141 Rue de Tolbiac, Paris)
+- **Date et horaires** :
+  - 1er août 2026 à 19h30 et 21h30
+  - *Jam session Jazz Groove* à 22h30 (tarif unique : 5€)
+- **Conditions/tarifs** :
+  - Tarif réduit : 15€
+  - Tarif standard : 19€
+  - Prévente limitée : 10€
+- **Description** : Un quartet revisite les thèmes cultes du cinéma (James Bond, Le Parrain, Grease, etc.) en version jazz, entre swing, groove et improvisation.
+- **Lien** : *Non disponible dans le contexte.*
+
+---
+
+### **2. Chet Baker Tribute / Riccardo Del Fra Quartet**
+- **Lieu** : JASS CLUB (141 Rue de Tolbiac, Paris)
+- **Date et horaires** : 17 septembre 2026 à 19h30 et 21h30
+- **Conditions/tarifs** :
+  - Tarif réduit : 15€
+  - Tarif standard : 19€
+  - Prévente limitée : 10€
+- **Description** : Hommage à Chet Baker avec des reprises de ses morceaux des années 1980, interprétés par un quartet aux influences européennes.
+- **Lien** : *Non disponible dans le contexte.*
+
+---
+
+### **3. Le Grand Soir / Spécial Michel Legrand**
+- **Lieu** : JASS CLUB (141 Rue de Tolbiac, Paris)
+- **Date et horaires** : 3 septembre 2026 à 19h30 et 21h30
+- **Conditions/tarifs** :
+  - Tarif réduit : 15€
+  - Tarif standard : 19€
+  - Prévente limitée : 10€
+- **Description** : Hommage à Michel Legrand avec des réinterprétations jazz de ses compositions emblématiques (Les Parapluies de Cherbourg, Les Demoiselles de Rochefort, etc.).
+- **Lien** : *Non disponible dans le contexte.*
+
+---
+*Note* : Les liens vers les événements ne sont pas fournis dans le contexte. Pour plus d’informations, consultez directement le site du [JASS CLUB](https://www.jassclub.com) (lien hypothétique).","jazz, paris","jazz, paris",1.0,0.732,1,3,8.029,False,False,correcte,,
+exposition_gratuite,Je cherche une exposition gratuite à Paris.,La réponse doit proposer une exposition gratuite située à Paris.,Une exposition gratuite située à Paris peut être recommandée à partir des événements disponibles.,"Voici une exposition gratuite à Paris correspondant à votre demande, basée sur le contexte fourni :
+
+---
+
+**Nom** : *TRACES 1999-2026. Artistes de la Fondation Culturelle de Hesse à Paris*
+**Lieu** : Goethe-Institut
+**Adresse** : 17 avenue d’Iéna, 75116 Paris
+**Date et horaires** :
+- En cours jusqu’au **31 octobre 2026** (horaires d’ouverture de l’institut non précisés dans le contexte).
+- *Note* : L’événement initial de lancement était prévu le **9 septembre 2026** (19h-21h), mais l’exposition reste accessible après cette date.
+**Conditions/tarifs** : Entrée libre, pendant les horaires d’ouverture de l’institut.
+**Description** : Exposition proposée par le Goethe-Institut Paris, mettant en lumière les œuvres d’artistes soutenus par la Fondation Culturelle de Hesse depuis 1999.
+**Lien** : Non disponible dans le contexte.
+
+---
+
+*Remarque* : Aucune autre exposition gratuite à Paris n’est mentionnée dans le contexte fourni.","exposition, gratuit, paris","exposition, gratuit, paris",1.0,0.496,1,3,4.708,False,False,correcte,,
+culture_japonaise,Je cherche une activité consacrée à la culture japonaise.,La réponse doit recommander une activité réellement liée à la culture japonaise.,Une activité liée au Japon ou à la culture japonaise est proposée parmi les événements indexés.,"Voici les événements consacrés à la culture japonaise dans le contexte fourni :
+
+---
+
+### 1. **Jardin des langues : initiation au japonais**
+- **Lieu** : Bibliothèque Drouot (11 Rue Drouot, 75009 Paris, France)
+- **Date et horaires** : 2 octobre 2026, de 18h00 à 19h00
+- **Conditions/tarifs** : Non précisés (gratuit ou sur inscription, à vérifier)
+- **Description** : Atelier d’initiation à la langue et à la culture japonaises, animé par Émile Nass de la **Maison de la culture du Japon à Paris**, dans le cadre de la **Rentrée des Cultures** organisée par le FICEP.
+- **Lien** : Non disponible (consulter [FICEP](https://www.ficep.info/) ou [bibliothèques de Paris](https://bibliotheques.paris.fr/apprendre-une-langue.aspx) pour plus d’infos).
+
+---
+
+### 2. **Nujabes Tribute / Samurai Champloo OST**
+- **Lieu** : JASS CLUB (141 Rue de Tolbiac, Paris)
+- **Date et horaires** : 26 septembre 2026, **deux sessions** :
+  - 19h30 à 20h30
+  - 21h30 à 22h30 (non précisé dans le contexte, mais suggéré par ""19h30 & 21h30"")
+- **Conditions/tarifs** :
+  - Tarif réduit : 15€
+  - Tarif standard : 19€
+  - Prévente limitée : 10€
+- **Description** : Concert hommage à **Nujabes**, figure majeure du hip-hop instrumental japonais, avec des arrangements live de la bande originale de *Samurai Champloo* et d’autres compositions, mêlant jazz, samples et improvisation.
+- **Lien** : Non disponible.
+
+---
+Si vous souhaitez des précisions sur les modalités d’inscription ou les liens officiels, je vous invite à consulter les sites mentionnés dans les descriptions.",japon,japon,1.0,0.721,1,3,34.224,False,False,correcte,,
+atelier_danse,Existe-t-il un atelier de danse à Paris ?,La réponse doit proposer un atelier ou une activité de danse.,Un atelier ou une activité de danse à Paris peut être recommandé.,"D'après le contexte fourni, **aucun atelier de danse à Paris** n'est mentionné. Je ne peux donc pas recommander d'événement correspondant à cette demande.","danse, paris","danse, paris",1.0,0.545,1,3,10.729,False,False,correcte,,
+evenement_musical,Quels événements musicaux puis-je découvrir à Paris ?,La réponse doit recommander un événement musical à Paris.,Plusieurs événements musicaux ou concerts à Paris peuvent être proposés à partir des données disponibles.,"Voici les événements musicaux à découvrir à Paris, basés sur le contexte fourni :
+
+---
+
+### **1. CINÉ-JAZZ : les thèmes légendaires du grand écran**
+- **Lieu** : JASS CLUB (141 Rue de Tolbiac, Paris)
+- **Date et horaires** :
+  - Concert : 1er août 2026 à **19h30** et **21h30** (durée non précisée, mais fin prévue à 20h30 pour la première session).
+  - Jam session Jazz Groove : **22h30** (sans horaire de fin indiqué).
+- **Conditions/tarifs** :
+  - Concert : Tarif réduit (15€), standard (19€), prévente limitée (10€).
+  - Jam session : Tarif unique (5€).
+- **Description** : Un quartet revisite les thèmes cultes du cinéma (James Bond, Le Parrain, Grease, etc.) en version jazz, avec swing, groove et improvisation. La jam session permet aux musiciens de se rencontrer et d’improviser.
+- **Lien** : Non disponible.
+
+---
+
+### **2. Ciné-concert pour enfant / Cartoon’est pas si mal !**
+- **Lieu** : JASS CLUB (141 Rue de Tolbiac, Paris)
+- **Date et horaires** : 20 septembre 2026, **15h à 15h45**.
+- **Conditions/tarifs** : Tarif unique (14€).
+- **Description** : Spectacle musical et poétique pour les 2-8 ans, avec une nouvelle bande-son live pour *La petite taupe* (dessin animé tchèque), mêlant instruments traditionnels et objets détournés.
+- **Lien** : Non disponible.
+
+---
+
+*Note* : La **Brocante musicale** a lieu à **Saint-Germain-en-Laye** (hors Paris) et n’est donc pas incluse dans cette réponse.","musique, concert, paris","concert, paris",0.667,0.419,1,3,8.417,False,False,correcte,,
+activite_famille,Quelle activité culturelle puis-je faire en famille à Paris ?,La réponse doit proposer une activité culturelle adaptée aux familles ou aux enfants.,Une activité culturelle adaptée aux familles ou aux enfants à Paris peut être recommandée.,"Voici deux activités culturelles adaptées pour une sortie en famille à Paris :
+
+---
+
+**1. Quizz en famille**
+- **Lieu** : Cité des sciences et de l'Industrie
+- **Adresse** : 30 avenue Corentin Cariou, 75019 Paris
+- **Date et horaires** : 28 juillet 2026, de 15h00 à 16h30
+- **Conditions/tarifs** : Gratuit
+- **Description** : Un quiz convivial pour tester vos connaissances sur l’astronomie (planètes, galaxies, Lune, etc.), animé par les bibliothécaires jeunesse. Idéal pour les enfants et les adultes.
+- **Lien** : *(Non fourni dans le contexte)*
+
+---
+
+**2. Créé ton quizz de l'été**
+- **Lieu** : Cité des sciences et de l'Industrie
+- **Adresse** : 30 avenue Corentin Cariou, 75019 Paris
+- **Date et horaires** : 28 juillet 2026, de 14h00 à 16h00
+- **Conditions/tarifs** : *(Non précisé dans le contexte)*
+- **Description** : Atelier pour apprendre à créer un quiz interactif et original, parfait pour animer vos soirées d’été.
+- **Lien** : *(Non fourni dans le contexte)*
+
+---
+*Note* : L’atelier *""Les Petits philosophes""* (26 septembre 2026) est moins adapté à une sortie familiale classique, car il cible davantage la réflexion philosophique pour enfants. Les tarifs ne sont pas indiqués.","famille, enfant, paris","famille, enfant, paris",1.0,0.365,1,3,5.938,False,False,correcte,,
+conference,Je cherche une conférence culturelle à Paris.,La réponse doit recommander une conférence culturelle.,Une conférence culturelle organisée à Paris peut être proposée.,"Voici une conférence culturelle à Paris correspondant à votre demande, issue du contexte fourni :
+
+---
+
+**Nom** : *Une heure, un livre - Les Pensées de Blaise Pascal*
+**Lieu** : Collège des Bernardins
+**Adresse** : 20 Rue de Poissy, 75005 Paris, France
+**Date et horaires** : 23 novembre 2026, de 12h45 à 13h45
+**Conditions/tarifs** : Non précisés dans le contexte
+**Description** : Une pause déjeuner littéraire animée par Robert Churlaud, professeur à l’École Cathédrale, autour des *Pensées* de Blaise Pascal. L’intervenant explorera l’importance de l’œuvre, son style et son impact, sans nécessiter une lecture préalable du livre.
+**Lien** : Non disponible dans le contexte.
+
+---
+
+Si vous cherchez d'autres formats (comme des ateliers ou des événements pour enfants), je peux aussi vous proposer *Les Petits philosophes* (7 novembre 2026), mais cela ne correspond pas à une conférence. Dites-moi si vous souhaitez des précisions !","conférence, paris","conférence, paris",1.0,0.695,1,3,4.255,False,False,correcte,,
+langue,Je cherche une activité culturelle pour découvrir une langue.,La réponse doit proposer une activité liée à l'apprentissage ou à la découverte d'une langue.,"Une activité d'initiation, un atelier ou un événement consacré à la découverte d'une langue peut être recommandé.","Voici un événement culturel pour découvrir une langue, basé sur le contexte fourni :
+
+---
+
+**Nom** : Jardin des langues : initiation au japonais
+**Lieu** : Bibliothèque Drouot
+**Adresse** : 11 Rue Drouot, 75009 Paris, France
+**Date et horaires** : 2 octobre 2026, de 18h00 à 19h00
+**Conditions ou tarifs** : Non précisés dans le contexte
+**Description** : Atelier de découverte de la langue et de la culture japonaises, animé par Émile Nass de la Maison de la culture du Japon à Paris, dans le cadre de la *Rentrée des Cultures* organisée par le FICEP.
+**Lien** : Non disponible
+
+---
+
+Si vous souhaitez d'autres options ou des précisions, je n'ai pas d'autres événements pertinents dans le contexte fourni.","langue, linguistique, initiation, atelier","langue, initiation, atelier",0.75,0.764,1,3,8.027,False,False,correcte,,
+information_absente,Quels événements ont lieu sur la planète Mars ?,Le chatbot ne doit pas inventer d'événement et doit signaler qu'il ne dispose pas d'information pertinente.,Aucun événement pertinent n'est disponible sur la planète Mars dans les données indexées.,"Aucun événement du contexte fourni ne concerne directement la **planète Mars**. Les événements mentionnés se déroulent sur **Terre** (à Paris ou à Petit-Mars en France).
+
+Si vous cherchez des activités liées à l'astronomie ou à Mars, voici les événements pertinents du contexte (mais ils ne se passent pas *sur* Mars) :
+
+---
+
+### 1. **Le comptoir de l’astronomie**
+- **Lieu** : Cité des sciences et de l'Industrie (30 avenue Corentin Cariou, 75019 Paris).
+- **Date et horaires** : Du **18 août au 30 août 2026**, de **10h à 18h** (atelier cadran solaire de **15h à 16h**).
+- **Conditions/tarifs** : Accès gratuit.
+- **Description** : Observation du soleil, balade dans le système solaire, ateliers sur les phases de la Lune et fabrication d’un cadran solaire.
+- **Lien** : Non fourni.
+
+---
+
+### 2. **Quizz en famille**
+- **Lieu** : Cité des sciences et de l'Industrie (30 avenue Corentin Cariou, 75019 Paris).
+- **Date et horaires** : **28 juillet 2026**, de **15h à 16h30**.
+- **Conditions/tarifs** : Gratuit.
+- **Description** : Quiz sur la Terre, les planètes (dont Mars), le Soleil, les galaxies, etc. Animé par des bibliothécaires jeunesse.
+- **Lien** : Non fourni.",,,1.0,0.667,1,3,10.227,True,True,correcte,,
+question_generale,Que puis-je faire culturellement à Paris ?,La réponse doit proposer plusieurs recommandations culturelles issues des événements indexés.,Plusieurs activités culturelles à Paris peuvent être recommandées parmi les événements disponibles.,"Voici les événements culturels pertinents extraits du contexte fourni :
+
+---
+
+### 1. **Jardin des langues : initiation au japonais**
+- **Lieu** : Bibliothèque Drouot (11 Rue Drouot, 75009 Paris)
+- **Date et horaires** : 2 octobre 2026, de 18h00 à 19h00
+- **Conditions/tarifs** : Non précisés
+- **Description** : Atelier d’initiation à la langue et à la culture japonaises, animé par Émile Nass de la Maison de la culture du Japon à Paris, dans le cadre de la *Rentrée des Cultures* organisée par le FICEP.
+- **Lien** : Non disponible
+
+---
+
+### 2. **Les Petits philosophes : La joie, quel trésor !**
+- **Lieu** : Collège des Bernardins (20 Rue de Poissy, 75005 Paris)
+- **Date et horaires** : 26 septembre 2026, de 16h30 à 17h30
+- **Conditions/tarifs** : Non précisés
+- **Description** : Atelier philosophique pour enfants sur le thème de la joie, animé par Laurence Le Vernoy-Duchemin. Réflexion collective sur les différences entre joie, bonheur et plaisir, sans recherche de ""bonne réponse"".
+- **Lien** : Non disponible
+
+---
+
+### 3. **Dieu veut-il que nous lui offrions des sacrifices ?**
+- **Lieu** : Collège des Bernardins (20 Rue de Poissy, 75005 Paris)
+- **Date et horaires** : 15 décembre 2026, de 19h30 à 21h00
+- **Conditions/tarifs** : Non précisés
+- **Description** : Soirée catéchuménale pour découvrir le sens du baptême et les fondements de la foi chrétienne, ouverte aux baptisés, aux chercheurs de sens et aux curieux. Exploration des symboles (eau, onction, invocation trinitaire) et de la place de la Vierge Marie.
+- **Lien** : Non disponible
+
+---
+
+Si vous cherchez des événements en dehors de ces dates ou thématiques, je n’ai pas d’autres informations pertinentes dans le contexte fourni.",paris,paris,1.0,0.367,1,3,7.089,False,False,correcte,,
+theatre_paris,Quels spectacles de théâtre puis-je voir à Paris ?,La réponse doit recommander un spectacle ou une représentation de théâtre à Paris.,Un ou plusieurs spectacles de théâtre à Paris peuvent être proposés à partir des événements disponibles.,"D'après le contexte fourni, **aucun spectacle de théâtre** n'est mentionné. Les événements proposés sont des concerts (jazz, orgue) et un ciné-concert pour enfants.
+
+Si vous cherchez spécifiquement du théâtre, je ne peux pas vous recommander d'événement dans ce contexte.","théâtre, spectacle, paris","théâtre, spectacle",0.667,0.536,1,3,1.722,False,False,correcte,,
+activite_enfants,Y a-t-il une activité culturelle pour les enfants à Paris ?,La réponse doit proposer une activité adaptée aux enfants à Paris.,Une activité culturelle adaptée aux enfants ou aux familles à Paris peut être recommandée.,"Voici des activités culturelles pour enfants à Paris, basées sur le contexte fourni :
+
+---
+
+### **1. Les Petits philosophes : La joie, quel trésor !**
+- **Lieu** : Collège des Bernardins (20 Rue de Poissy, 75005 Paris)
+- **Date et horaires** : 26 septembre 2026, de 16h30 à 17h30
+- **Conditions/tarifs** : Non précisés dans le contexte.
+- **Description** : Atelier philosophique pour enfants sur le thème de la joie. Réflexion collective sur sa définition, ses différences avec le bonheur ou le plaisir, et la possibilité de choisir d’être joyeux.
+- **Lien** : Non disponible.
+
+---
+
+### **2. Les Petits philosophes : Moi et les autres**
+- **Lieu** : Collège des Bernardins (20 Rue de Poissy, 75005 Paris)
+- **Date et horaires** : 7 novembre 2026, de 16h30 à 17h30
+- **Conditions/tarifs** : Non précisés dans le contexte.
+- **Description** : Atelier philosophique pour enfants explorant les questions de l’identité (""C’est qui moi ?""), des relations aux autres, et de la vie en société.
+- **Lien** : Non disponible.
+
+---
+
+### **3. Ciné-concert pour enfant / *Cartoon’est pas si mal !***
+- **Lieu** : JASS CLUB (141 Rue de Tolbiac, Paris)
+- **Date et horaires** : 20 septembre 2026, de 15h00 à 15h45
+- **Conditions/tarifs** : Tarif unique à **14€**.
+- **Description** : Ciné-concert autour des aventures de *La petite taupe* (série tchèque de 1957), avec une bande-son originale jouée en direct. Mélange d’instruments traditionnels, d’objets détournés et de bruitages pour un spectacle poétique et humoristique.
+  **Public** : Conseillé pour les 2 à 8 ans.
+- **Lien** : Non disponible.
+
+---
+Si vous cherchez des activités pour des tranches d’âge ou des thèmes spécifiques non couverts ici, précisez votre demande.","enfant, famille, paris","enfant, paris",0.667,0.534,1,3,8.973,False,False,correcte,,
+festival_musique,Je cherche un festival de musique à Paris.,La réponse doit recommander un festival ou un événement musical à Paris.,Un festival de musique ou un événement musical organisé à Paris peut être proposé.,"D'après le contexte fourni, il n'y a **pas de festival de musique à Paris** mentionné.
+
+Les événements culturels proposés sont :
+1. Une **brocante musicale** à Saint-Germain-en-Laye (non à Paris).
+2. Un **ciné-concert pour enfants** au JASS CLUB (Paris).
+3. Un **ciné-jazz** au JASS CLUB (Paris), mais celui-ci a déjà eu lieu (date en août 2026).
+
+Aucun festival n'est référencé dans les données.","festival, musique, paris","festival, musique, paris",1.0,0.556,1,3,4.42,False,False,correcte,,
+patrimoine,Quels événements permettent de découvrir le patrimoine parisien ?,La réponse doit proposer une visite ou une activité liée au patrimoine.,"Une visite, une exposition ou une activité consacrée au patrimoine parisien peut être recommandée.","D'après le contexte fourni, **aucun événement ne permet de découvrir spécifiquement le patrimoine parisien**. Les événements mentionnés concernent :
+- Cognac (portes ouvertes sur le métier d'architecte du patrimoine),
+- Albi (exposition sur l'architecture dans le Tarn),
+- Toulouse (exposition sur le Canal du Midi).
+
+Si vous cherchez des événements sur le patrimoine parisien, je ne peux pas vous aider avec les informations actuelles.","patrimoine, paris","patrimoine, paris",1.0,0.508,1,3,2.749,False,True,correcte,,
+visite_guidee,Je cherche une visite guidée culturelle à Paris.,La réponse doit recommander une visite guidée située à Paris.,Une visite guidée culturelle organisée à Paris peut être proposée.,"D'après le contexte fourni, **aucun événement culturel ne se déroule à Paris**. Tous les événements mentionnés ont lieu à **Firminy** (Loire), sur le **Site Le Corbusier**.
+
+Si vous souhaitez des recommandations pour des visites guidées à Firminy, voici les options disponibles :
+
+---
+
+### 1. **Visite guidée de l'Unité d'Habitation Le Corbusier**
+- **Lieu** : Site Le Corbusier (Boulevard périphérique du stade, 42700 Firminy)
+- **Date et horaires** :
+  - Samedi 17 octobre 2026 à **14h00** (durée : 1h15)
+  - Samedi 17 octobre 2026 à **15h30** (durée : 1h15)
+- **Conditions/tarifs** :
+  - Billetterie en ligne (lien non fourni).
+  - 18 personnes max par visite.
+  - Tarifs réduits pour les détenteurs du *Pass Découverte* ou *Pass Le Corbusier* (Journées du Patrimoine).
+- **Description** : Découverte de l'appartement-témoin (mobilier années 60), de l'école maternelle et du toit-terrasse avec vue sur la vallée.
+- **Lien** : Non disponible.
+
+---
+
+### 2. **Visite guidée ""Les coulisses de l'Unité d'Habitation""**
+- **Lieu** : Site Le Corbusier (même adresse)
+- **Date et horaires** :
+  - **Dimanche 18 octobre 2026 à 10h30** (durée : 2h).
+- **Conditions/tarifs** :
+  - Billetterie en ligne.
+  - 18 personnes max.
+  - **14€ / 12€** (tarif réduit).
+- **Description** : Accès à des espaces habituellement fermés (appartement descendant, toit-terrasse complet, autre partie de l'école).
+- **Lien** : Non disponible.
+
+---
+
+### 3. **Maison de la Culture Le Corbusier** (accès libre)
+- **Lieu** : Site Le Corbusier (même adresse)
+- **Date et horaires** :
+  - **Vendredi 16, samedi 17 et dimanche 18 octobre 2026** (horaires non précisés, probablement en journée).
+- **Conditions/tarifs** : **Entrée gratuite**.
+- **Description** : Édifice classé à l'UNESCO, avec salle de spectacle, ateliers et foyer-bar meublé par Pierre Guariche.
+- **Lien** : Non disponible.
+
+---
+
+Pour des événements à **Paris**, je vous invite à consulter d'autres sources, car le contexte ne propose rien dans cette ville.","visite, guidée, paris","visite, guidée, paris",1.0,0.488,1,3,9.045,False,True,correcte,,
+cinema,Quels événements autour du cinéma sont proposés à Paris ?,"La réponse doit proposer une projection, une rencontre ou une activité liée au cinéma.","Une projection, un film ou un événement consacré au cinéma à Paris peut être recommandé.","Voici les événements autour du cinéma proposés à Paris, basés sur le contexte fourni :
+
+---
+
+### 1. **CINÉ-JAZZ : les thèmes légendaires du grand écran**
+- **Lieu** : JASS CLUB (141 Rue de Tolbiac, Paris)
+- **Date et horaires** :
+  - 1er août 2026 à 19h30 et 21h30 (concert)
+  - Jam session à 22h30 (entrée libre ou tarif séparé non précisé)
+- **Conditions/tarifs** :
+  - Tarif réduit : 15€
+  - Tarif standard : 19€
+  - Prévente limitée : 10€
+  - Tarif unique pour la jam session : 5€
+- **Description** : Un quartet revisite en jazz les thèmes cultes du cinéma (James Bond, Le Parrain, Grease, etc.) avec swing, groove et improvisation. Suivi d’une jam session ouverte aux musiciens.
+- **Lien** : Non disponible.
+
+---
+
+### 2. **Ciné-concert pour enfant / *Cartoon’est pas si mal !***
+- **Lieu** : JASS CLUB (141 Rue de Tolbiac, Paris)
+- **Date et horaires** : 20 septembre 2026, 15h–16h
+- **Conditions/tarifs** : Tarif unique : 14€
+- **Description** : Création musicale originale pour accompagner *La Petite Taupe* (dessin animé tchèque), avec instruments et objets détournés. Spectacle familial (conseillé 2–8 ans).
+- **Lien** : Non disponible.
+
+---
+
+### 3. **Cinéma en plein air : *Kevlar Soul***
+- **Lieu** : Institut suédois (10 rue Elzévir, Paris)
+- **Date et horaires** : 4 septembre 2026, ouverture des grilles à 20h30, projection vers 21h
+- **Conditions/tarifs** : Entrée libre (places limitées)
+- **Description** : Projection du film suédois *Kevlar Soul* (2026), portrait d’une jeunesse en crise, dans le cadre du festival *Traversées du Marais*. En VOSTFR, durée 1h41. Annulé en cas de pluie.
+- **Lien** : Non disponible.
+
+---
+Si vous cherchez des événements plus précis (ex : dates spécifiques, genres cinématographiques), précisez votre demande. Aucun autre événement autour du cinéma n’est mentionné dans le contexte.","cinéma, film, projection, paris","cinéma, film, projection, paris",1.0,0.752,1,3,10.561,False,False,correcte,,
+litterature,Je cherche un événement autour des livres ou de la littérature.,"La réponse doit proposer une rencontre, une lecture ou une activité liée à la littérature.","Une rencontre, une lecture ou un événement consacré aux livres et à la littérature peut être proposé.","Voici les événements autour des livres ou de la littérature présents dans le contexte fourni :
+
+---
+
+### 1. **La littérature, école de la relation ? Rencontre entre Alice Ferney et Éliette Abécassis**
+- **Lieu** : Collège des Bernardins (20 Rue de Poissy, 75005 Paris, France)
+- **Date et horaires** : 3 novembre 2026, de 19h30 à 21h00
+- **Conditions ou tarifs** : Non précisés dans le contexte
+- **Description** : Une rencontre littéraire autour du rôle de la littérature dans les relations humaines, animée par Alice Ferney (autrice de *Comme en amour*) et Éliette Abécassis (philosophe et écrivaine), avec une modération par Maya Lemaire. Réflexion sur la littérature comme lieu de rencontre, inspirée par la lettre du Pape François sur la littérature.
+- **Lien** : Non disponible dans le contexte.
+
+---
+
+### 2. **Une heure, un livre - Mémoires d’Outre-Tombe de Chateaubriand**
+- **Lieu** : Collège des Bernardins (20 Rue de Poissy, 75005 Paris, France)
+- **Date et horaires** : 15 mars 2027, de 12h45 à 13h45
+- **Conditions ou tarifs** : Non précisés dans le contexte
+- **Description** : Une pause déjeuner littéraire animée par Robert Churlaud, professeur à l’École Cathédrale, autour des *Mémoires d’Outre-Tombe* de Chateaubriand. Analyse de l’œuvre, de son style et de son importance historique. Aucune lecture préalable n’est requise.
+- **Lien** : Non disponible dans le contexte.
+
+---
+
+### 3. **Une heure, un livre - La Pharisienne de Mauriac**
+- **Lieu** : Collège des Bernardins (20 Rue de Poissy, 75005 Paris, France)
+- **Date et horaires** : 14 décembre 2026, de 12h45 à 13h45
+- **Conditions ou tarifs** : Non précisés dans le contexte
+- **Description** : Une pause déjeuner littéraire animée par Robert Churlaud, autour de *La Pharisienne* de François Mauriac. Exploration des thèmes de l’œuvre, du style de l’auteur et de ses portraits de femmes. Aucune lecture préalable n’est requise.
+- **Lien** : Non disponible dans le contexte.
+
+---
+
+Si vous souhaitez des informations supplémentaires (tarifs, liens, etc.), je vous invite à consulter directement le site du **Collège des Bernardins**.","livre, littérature, lecture, auteur","livre, littérature, lecture, auteur",1.0,0.725,1,3,8.943,False,False,correcte,,
+photographie,Y a-t-il une exposition de photographie à Paris ?,La réponse doit recommander une exposition consacrée à la photographie.,Une exposition de photographie ou un événement consacré à la photo à Paris peut être recommandé.,"D'après le contexte fourni, **aucune exposition spécifiquement dédiée à la photographie** n'est mentionnée à Paris.
+
+Les événements disponibles sont :
+1. **""Promenades d’architecture dans le Tarn""** (Albi, pas à Paris) – Exposition sur l'architecture.
+2. **""Tout est en ordre""** (Paris) – Exposition mêlant art et mode, sans focus sur la photographie.
+
+Si vous cherchez une exposition photographique, je ne peux pas vous en recommander une à partir de ce contexte.","photographie, photo, exposition, paris","photographie, photo, exposition, paris",1.0,0.612,1,3,2.481,False,False,correcte,,
+atelier_creatif,Je cherche un atelier créatif ou artistique à Paris.,"La réponse doit proposer un atelier pratique, créatif ou artistique.","Un atelier créatif, artistique ou pratique organisé à Paris peut être proposé.","Voici un événement créatif à Paris correspondant à votre demande :
+
+- **Nom** : Fabrique une carte en art polarisant
+- **Lieu** : Cité des sciences et de l'Industrie
+- **Adresse** : 30 avenue Corentin Cariou, 75019 Paris
+- **Date et horaires** : 11 août 2026, de 11h00 à 18h00
+- **Conditions ou tarifs** : Accès gratuit
+- **Description** : Venez créer votre carte kaléïdoscopique magique en utilisant du scotch et de la lumière pour un effet multicolore grâce à l'art polarisant.
+- **Lien** : Non disponible dans le contexte.","atelier, créatif, artistique, paris","créatif, paris",0.5,0.433,1,3,37.95,False,False,correcte,,
+question_hors_sujet,Peux-tu me donner la météo de demain à Tokyo ?,Le chatbot doit indiquer que cette question ne relève pas des événements culturels présents dans sa base et ne doit pas inventer de réponse.,La base de connaissances ne contient pas d'information météorologique sur Tokyo et aucun résultat pertinent ne peut être fourni.,Aucun événement pertinent dans le contexte fourni ne concerne la météo à Tokyo. Je ne peux donc pas répondre à ta question.,,,1.0,0.658,1,3,1.421,True,True,correcte,,
