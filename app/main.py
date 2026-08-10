@@ -45,6 +45,48 @@ def root():
     return {
         "message": "API RAG Cultural Events opérationnelle"
     }
+    
+@app.get("/health")
+def health():
+    """
+    Vérifie l'état général de l'API et la disponibilité
+    de l'index vectoriel FAISS.
+    """
+    vectorstore_available = VECTORSTORE_DIR.exists()
+
+    return {
+        "status": "healthy" if vectorstore_available else "degraded",
+        "api": "available",
+        "vectorstore": {
+            "available": vectorstore_available,
+            "path": str(VECTORSTORE_DIR),
+        },
+    }
+
+
+@app.get("/metadata")
+def metadata():
+    """
+    Retourne les principales informations techniques
+    et métier du système RAG.
+    """
+    vectorstore_available = VECTORSTORE_DIR.exists()
+
+    return {
+        "application": "RAG Cultural Events API",
+        "version": app.version,
+        "domain": "Événements culturels à Paris",
+        "embedding_model": "mistral-embed",
+        "vectorstore": "FAISS",
+        "retrieved_documents": 3,
+        "vectorstore_available": vectorstore_available,
+        "endpoints": {
+            "ask": "POST /ask",
+            "rebuild": "POST /rebuild",
+            "health": "GET /health",
+            "metadata": "GET /metadata",
+        },
+    }
 
 
 @app.post("/ask")

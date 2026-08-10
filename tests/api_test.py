@@ -109,3 +109,33 @@ def test_ask_rejects_invalid_json_type() -> None:
     )
 
     assert response.status_code in {400, 422}, response.text
+    
+def test_health_endpoint():
+    response = requests.get(
+        f"{BASE_URL}/health",
+        timeout=10,
+    )
+
+    assert response.status_code == 200
+
+    data = response.json()
+
+    assert data["status"] in ["healthy", "degraded"]
+    assert data["api"] == "available"
+    assert "vectorstore" in data
+
+
+def test_metadata_endpoint():
+    response = requests.get(
+        f"{BASE_URL}/metadata",
+        timeout=10,
+    )
+
+    assert response.status_code == 200
+
+    data = response.json()
+
+    assert data["application"] == "RAG Cultural Events API"
+    assert data["embedding_model"] == "mistral-embed"
+    assert data["vectorstore"] == "FAISS"
+    assert "endpoints" in data

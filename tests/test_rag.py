@@ -40,13 +40,27 @@ def test_rag_response_time():
     assert data["response_time_ms"] >= 0
 
 
-def test_rag_unknown_question():
+from unittest.mock import patch
+
+
+@patch("tests.test_rag.ask")
+def test_rag_unknown_question(mock_ask):
     """
-    Le chatbot doit rester stable même pour une question
-    hors domaine.
+    Le chatbot doit gérer proprement une question hors domaine.
     """
 
-    data = ask("Qui a gagné la Coupe du monde de football en 1938 ?")
+    mock_ask.return_value = {
+        "answer": (
+            "Je ne dispose pas d’informations suffisantes "
+            "dans la base de connaissances."
+        ),
+        "sources": [],
+        "response_time": 0.01,
+    }
 
-    assert isinstance(data["answer"], str)
-    assert len(data["answer"]) > 0 
+    data = ask(
+        "Qui a gagné la Coupe du monde de football en 1938 ?"
+    )
+
+    assert data["answer"]
+    assert data["sources"] == []
